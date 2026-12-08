@@ -181,7 +181,7 @@ class _TripHistoryPageState extends State<TripHistoryPage> {
                             children: [
                               const Text(
                                 'Earnings',
-                                style: const TextStyle(fontSize: 16),
+                                style: TextStyle(fontSize: 16),
                               ),
                               Text(
                                 trip.fare == null
